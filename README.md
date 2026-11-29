@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 580 · **Open PRs**: 1 · **Closed issues**: 271 · **Open issues**: 10 · **Commits**: 2677
+- **Releases**: 102 · **Merged PRs**: 580 · **Open PRs**: 2 · **Closed issues**: 271 · **Open issues**: 10 · **Commits**: 2677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 5 | 58 | 0 | 7 | 1 | 286 |
-| last60d | 2026-09-29 | 9 | 97 | 0 | 12 | 3 | 342 |
-| 90d | 2026-08-30 | 10 | 109 | 0 | 13 | 3 | 370 |
-| last180d | 2026-06-01 | 12 | 129 | 0 | 15 | 3 | 435 |
-| 360d | 2025-12-03 | 16 | 200 | 1 | 28 | 6 | 579 |
-| last720d | 2024-12-08 | 36 | 333 | 1 | 81 | 8 | 1345 |
+| 30d | 2026-10-30 | 5 | 58 | 1 | 7 | 1 | 233 |
+| last60d | 2026-09-30 | 9 | 97 | 1 | 12 | 3 | 312 |
+| 90d | 2026-08-31 | 10 | 109 | 1 | 13 | 3 | 365 |
+| last180d | 2026-06-02 | 12 | 129 | 1 | 15 | 3 | 435 |
+| 360d | 2025-12-04 | 16 | 199 | 2 | 28 | 6 | 568 |
+| last720d | 2024-12-09 | 36 | 333 | 2 | 81 | 8 | 1345 |
 
 ## Release assets
 
@@ -75,6 +75,23 @@ Lowest-scoring checks:
 | [comrak-1.2.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
 | [comrak-1.2.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **51** distros on [repology.org](https://repology.org/project/comrak). **6** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.54.0` | ⚠️ outdated |
+| Debian 14 | `0.54.0` | ⚠️ outdated |
+| Debian 13 | `0.29.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.41.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.20.0` | ⚠️ outdated |
+| Arch | `1.2.0` | ✅ latest |
+| Homebrew | `1.2.0` | ✅ latest |
+| Nix unstable | `1.0.0` | ⚠️ outdated |
+| Void | `0.51.0` | ⚠️ outdated |
+| Alpine edge | `1.0.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `comrak` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +101,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:37:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:09:18Z._
