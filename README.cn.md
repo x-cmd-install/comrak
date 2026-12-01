@@ -26,13 +26,13 @@ x install comrak
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.9 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/4 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install comrak
 ## 发布
 
 - **最新版本**: `v1.2.0` (2026-11-23)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 1,759 · **Fork**: 208 · **开放 issue**: 281 · **贡献者**: 94
+- **Star**: 1,760 · **Fork**: 208 · **开放 issue**: 281 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 102 · **已合并 PR**: 583 · **开放 PR**: 1 · **已关闭 issue**: 271 · **开放 issue**: 10 · **提交数**: 2688
+- **发布数**: 102 · **已合并 PR**: 585 · **开放 PR**: 1 · **已关闭 issue**: 271 · **开放 issue**: 10 · **提交数**: 2692
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 61 | 0 | 6 | 1 | 0 |
-| last60d | 2026-10-01 | 9 | 89 | 0 | 12 | 3 | 0 |
-| 90d | 2026-09-01 | 10 | 112 | 0 | 13 | 3 | 0 |
-| last180d | 2026-06-03 | 12 | 132 | 0 | 15 | 3 | 0 |
-| 360d | 2025-12-05 | 16 | 201 | 1 | 28 | 6 | 0 |
-| last720d | 2024-12-10 | 36 | 336 | 1 | 79 | 8 | 1356 |
+| 30d | 2026-11-01 | 5 | 63 | 0 | 6 | 1 | 243 |
+| last60d | 2026-10-02 | 9 | 84 | 0 | 12 | 3 | 322 |
+| 90d | 2026-09-02 | 10 | 114 | 0 | 13 | 3 | 375 |
+| last180d | 2026-06-04 | 12 | 134 | 0 | 15 | 3 | 445 |
+| 360d | 2025-12-06 | 16 | 203 | 1 | 28 | 6 | 578 |
+| last720d | 2024-12-11 | 36 | 338 | 1 | 79 | 8 | 1360 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ comrak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:08:57Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:55:38Z._
