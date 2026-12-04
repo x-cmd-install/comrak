@@ -14,12 +14,12 @@ x install comrak
 
 ## Code insight
 
-Total: **64,375** lines of code across **145** files in the top 5 languages.
+Total: **67,351** lines of code across **146** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 62,588 | 679 | 4,302 | 133 |
-| OCaml | 715 | 0 | 46 | 1 |
+| Rust | 65,604 | 639 | 4,655 | 134 |
+| OCaml | 675 | 0 | 43 | 1 |
 | Css | 318 | 0 | 80 | 2 |
 | Nix | 283 | 2 | 30 | 5 |
 | Toml | 193 | 6 | 33 | 4 |
@@ -42,38 +42,55 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.2.0` (2026-11-23)
-- **Last commit**: 2026-12-02
+- **Latest**: `v1.3.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,761 · **Forks**: 210 · **Open issues**: 282 · **Contributors**: 95
+- **Stars**: 1,761 · **Forks**: 210 · **Open issues**: 284 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 585 · **Open PRs**: 1 · **Closed issues**: 271 · **Open issues**: 11 · **Commits**: 2693
+- **Releases**: 103 · **Merged PRs**: 589 · **Open PRs**: 1 · **Closed issues**: 271 · **Open issues**: 13 · **Commits**: 2733
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 5 | 60 | 0 | 6 | 2 | 244 |
-| last60d | 2026-10-03 | 9 | 80 | 0 | 12 | 4 | 323 |
-| 90d | 2026-09-03 | 10 | 114 | 0 | 13 | 4 | 376 |
-| last180d | 2026-06-05 | 12 | 134 | 0 | 15 | 4 | 446 |
-| 360d | 2025-12-07 | 16 | 203 | 1 | 28 | 7 | 579 |
-| last720d | 2024-12-12 | 36 | 337 | 1 | 78 | 9 | 1361 |
+| 30d | 2026-11-04 | 6 | 59 | 0 | 4 | 4 | 280 |
+| last60d | 2026-10-05 | 10 | 83 | 0 | 12 | 6 | 359 |
+| 90d | 2026-09-05 | 11 | 118 | 0 | 13 | 6 | 412 |
+| last180d | 2026-06-07 | 13 | 138 | 0 | 15 | 6 | 482 |
+| 360d | 2025-12-09 | 17 | 206 | 1 | 27 | 9 | 615 |
+| last720d | 2024-12-14 | 37 | 339 | 1 | 77 | 11 | 1397 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [comrak-1.2.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-aarch64-apple-darwin) | 3.1 MiB | `native/darwin/arm64` |
-| [comrak-1.2.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-aarch64-pc-windows-msvc.exe) | 3.0 MiB | `native/win/arm64` |
-| [comrak-1.2.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-aarch64-unknown-linux-musl) | 3.7 MiB | `native/linux/arm64/musl` |
-| [comrak-1.2.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
-| [comrak-1.2.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.2.0/comrak-1.2.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+| [comrak-1.3.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-apple-darwin) | 3.1 MiB | `native/darwin/arm64` |
+| [comrak-1.3.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-pc-windows-msvc.exe) | 3.0 MiB | `native/win/arm64` |
+| [comrak-1.3.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-unknown-linux-musl) | 3.7 MiB | `native/linux/arm64/musl` |
+| [comrak-1.3.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
+| [comrak-1.3.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+
+## Distribution status
+
+Reported by **50** distros on [repology.org](https://repology.org/project/comrak). **5** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.54.0` | ⚠️ outdated |
+| Debian 14 | `0.54.0` | ⚠️ outdated |
+| Debian 13 | `0.29.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.41.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.20.0` | ⚠️ outdated |
+| Arch | `1.3.0` | ✅ latest |
+| Homebrew | `1.3.0` | ✅ latest |
+| Nix unstable | `1.2.0` | ⚠️ outdated |
+| Void | `0.51.0` | ⚠️ outdated |
+| Alpine edge | `1.2.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -84,4 +101,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:32:18Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:24:10Z._
