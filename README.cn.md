@@ -14,15 +14,15 @@ x install comrak
 
 ## 代码洞察
 
-合计: **67,351** 行代码（覆盖前 5 种语言、共 **146** 个文件）。
+合计: **68,654** 行代码（覆盖前 5 种语言、共 **153** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 65,604 | 639 | 4,655 | 134 |
+| Rust | 66,890 | 642 | 4,778 | 141 |
 | OCaml | 675 | 0 | 43 | 1 |
 | Css | 318 | 0 | 80 | 2 |
 | Nix | 283 | 2 | 30 | 5 |
-| Toml | 193 | 6 | 33 | 4 |
+| Toml | 199 | 6 | 35 | 4 |
 
 ## OpenSSF Scorecard 评分
 
@@ -43,27 +43,27 @@ x install comrak
 ## 发布
 
 - **最新版本**: `v1.3.0` (2026-12-03)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 1,761 · **Fork**: 210 · **开放 issue**: 284 · **贡献者**: 96
+- **Star**: 1,762 · **Fork**: 210 · **开放 issue**: 284 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 103 · **已合并 PR**: 589 · **开放 PR**: 1 · **已关闭 issue**: 271 · **开放 issue**: 13 · **提交数**: 2733
+- **发布数**: 103 · **已合并 PR**: 592 · **开放 PR**: 1 · **已关闭 issue**: 273 · **开放 issue**: 11 · **提交数**: 2749
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 6 | 59 | 0 | 4 | 4 | 280 |
-| last60d | 2026-10-05 | 10 | 83 | 0 | 12 | 6 | 359 |
-| 90d | 2026-09-05 | 11 | 118 | 0 | 13 | 6 | 412 |
-| last180d | 2026-06-07 | 13 | 138 | 0 | 15 | 6 | 482 |
-| 360d | 2025-12-09 | 17 | 206 | 1 | 27 | 9 | 615 |
-| last720d | 2024-12-14 | 37 | 339 | 1 | 77 | 11 | 1397 |
+| 30d | 2026-11-05 | 6 | 59 | 0 | 5 | 2 | 293 |
+| last60d | 2026-10-06 | 10 | 85 | 0 | 14 | 4 | 372 |
+| 90d | 2026-09-06 | 11 | 120 | 0 | 15 | 4 | 425 |
+| last180d | 2026-06-08 | 13 | 141 | 0 | 17 | 4 | 495 |
+| 360d | 2025-12-10 | 16 | 208 | 1 | 29 | 7 | 628 |
+| last720d | 2024-12-15 | 37 | 342 | 1 | 78 | 9 | 1404 |
 
 ## Release 资产
 
@@ -75,23 +75,6 @@ x install comrak
 | [comrak-1.3.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
 | [comrak-1.3.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/comrak) 上共有 **50** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**43** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.54.0` | ⚠️ outdated |
-| Debian 14 | `0.54.0` | ⚠️ outdated |
-| Debian 13 | `0.29.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.41.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.20.0` | ⚠️ outdated |
-| Arch | `1.3.0` | ✅ latest |
-| Homebrew | `1.3.0` | ✅ latest |
-| Nix unstable | `1.2.0` | ⚠️ outdated |
-| Void | `0.51.0` | ⚠️ outdated |
-| Alpine edge | `1.2.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 comrak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `comrak` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +84,4 @@ comrak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:24:10Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:30:04Z._
