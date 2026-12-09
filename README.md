@@ -14,15 +14,15 @@ x install comrak
 
 ## Code insight
 
-Total: **68,654** lines of code across **153** files in the top 5 languages.
+Total: **75,573** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 66,890 | 642 | 4,778 | 141 |
-| OCaml | 675 | 0 | 43 | 1 |
+| Rust | 73,795 | 658 | 5,622 | 146 |
+| OCaml | 665 | 0 | 42 | 1 |
 | Css | 318 | 0 | 80 | 2 |
-| Nix | 283 | 2 | 30 | 5 |
-| Toml | 199 | 6 | 35 | 4 |
+| Nix | 291 | 2 | 31 | 5 |
+| Toml | 215 | 6 | 37 | 5 |
 
 ## OpenSSF Scorecard
 
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.3.0` (2026-12-03)
-- **Last commit**: 2026-12-05
+- **Latest**: `v1.4.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,762 · **Forks**: 210 · **Open issues**: 284 · **Contributors**: 96
+- **Stars**: 1,763 · **Forks**: 209 · **Open issues**: 284 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 592 · **Open PRs**: 2 · **Closed issues**: 273 · **Open issues**: 11 · **Commits**: 2749
+- **Releases**: 104 · **Merged PRs**: 600 · **Open PRs**: 1 · **Closed issues**: 273 · **Open issues**: 11 · **Commits**: 2984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 56 | 1 | 5 | 2 | 232 |
-| last60d | 2026-10-07 | 9 | 85 | 1 | 14 | 4 | 370 |
-| 90d | 2026-09-07 | 10 | 120 | 1 | 14 | 4 | 424 |
-| last180d | 2026-06-09 | 13 | 141 | 1 | 17 | 4 | 495 |
-| 360d | 2025-12-11 | 16 | 208 | 2 | 29 | 7 | 626 |
-| last720d | 2024-12-16 | 37 | 342 | 2 | 78 | 9 | 1404 |
+| 30d | 2026-11-09 | 7 | 63 | 0 | 4 | 2 | 459 |
+| last60d | 2026-10-10 | 10 | 93 | 0 | 14 | 4 | 597 |
+| 90d | 2026-09-10 | 11 | 128 | 0 | 14 | 4 | 651 |
+| last180d | 2026-06-12 | 14 | 149 | 0 | 17 | 4 | 722 |
+| 360d | 2025-12-14 | 17 | 215 | 1 | 28 | 7 | 853 |
+| last720d | 2024-12-19 | 37 | 346 | 1 | 77 | 9 | 1627 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [comrak-1.3.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-apple-darwin) | 3.1 MiB | `native/darwin/arm64` |
-| [comrak-1.3.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-pc-windows-msvc.exe) | 3.0 MiB | `native/win/arm64` |
-| [comrak-1.3.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-unknown-linux-musl) | 3.7 MiB | `native/linux/arm64/musl` |
-| [comrak-1.3.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
-| [comrak-1.3.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+| [comrak-1.4.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-apple-darwin) | 3.3 MiB | `native/darwin/arm64` |
+| [comrak-1.4.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-pc-windows-msvc.exe) | 3.1 MiB | `native/win/arm64` |
+| [comrak-1.4.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-unknown-linux-musl) | 3.8 MiB | `native/linux/arm64/musl` |
+| [comrak-1.4.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-pc-windows-msvc.exe) | 3.4 MiB | `native/win/x64` |
+| [comrak-1.4.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-unknown-linux-musl) | 4.2 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:17:02Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:09:18Z._

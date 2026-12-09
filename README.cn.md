@@ -14,15 +14,15 @@ x install comrak
 
 ## 代码洞察
 
-合计: **68,654** 行代码（覆盖前 5 种语言、共 **153** 个文件）。
+合计: **75,573** 行代码（覆盖前 5 种语言、共 **159** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 66,890 | 642 | 4,778 | 141 |
-| OCaml | 675 | 0 | 43 | 1 |
+| Rust | 73,795 | 658 | 5,622 | 146 |
+| OCaml | 665 | 0 | 42 | 1 |
 | Css | 318 | 0 | 80 | 2 |
-| Nix | 283 | 2 | 30 | 5 |
-| Toml | 199 | 6 | 35 | 4 |
+| Nix | 291 | 2 | 31 | 5 |
+| Toml | 215 | 6 | 37 | 5 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,38 +42,38 @@ x install comrak
 
 ## 发布
 
-- **最新版本**: `v1.3.0` (2026-12-03)
-- **最近提交**: 2026-12-05
+- **最新版本**: `v1.4.0` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 1,762 · **Fork**: 210 · **开放 issue**: 284 · **贡献者**: 96
+- **Star**: 1,763 · **Fork**: 209 · **开放 issue**: 284 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 103 · **已合并 PR**: 592 · **开放 PR**: 2 · **已关闭 issue**: 273 · **开放 issue**: 11 · **提交数**: 2749
+- **发布数**: 104 · **已合并 PR**: 600 · **开放 PR**: 1 · **已关闭 issue**: 273 · **开放 issue**: 11 · **提交数**: 2984
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 56 | 1 | 5 | 2 | 232 |
-| last60d | 2026-10-07 | 9 | 85 | 1 | 14 | 4 | 370 |
-| 90d | 2026-09-07 | 10 | 120 | 1 | 14 | 4 | 424 |
-| last180d | 2026-06-09 | 13 | 141 | 1 | 17 | 4 | 495 |
-| 360d | 2025-12-11 | 16 | 208 | 2 | 29 | 7 | 626 |
-| last720d | 2024-12-16 | 37 | 342 | 2 | 78 | 9 | 1404 |
+| 30d | 2026-11-09 | 7 | 63 | 0 | 4 | 2 | 459 |
+| last60d | 2026-10-10 | 10 | 93 | 0 | 14 | 4 | 597 |
+| 90d | 2026-09-10 | 11 | 128 | 0 | 14 | 4 | 651 |
+| last180d | 2026-06-12 | 14 | 149 | 0 | 17 | 4 | 722 |
+| 360d | 2025-12-14 | 17 | 215 | 1 | 28 | 7 | 853 |
+| last720d | 2024-12-19 | 37 | 346 | 1 | 77 | 9 | 1627 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [comrak-1.3.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-apple-darwin) | 3.1 MiB | `native/darwin/arm64` |
-| [comrak-1.3.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-pc-windows-msvc.exe) | 3.0 MiB | `native/win/arm64` |
-| [comrak-1.3.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-aarch64-unknown-linux-musl) | 3.7 MiB | `native/linux/arm64/musl` |
-| [comrak-1.3.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-pc-windows-msvc.exe) | 3.3 MiB | `native/win/x64` |
-| [comrak-1.3.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.3.0/comrak-1.3.0-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+| [comrak-1.4.0-aarch64-apple-darwin](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-apple-darwin) | 3.3 MiB | `native/darwin/arm64` |
+| [comrak-1.4.0-aarch64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-pc-windows-msvc.exe) | 3.1 MiB | `native/win/arm64` |
+| [comrak-1.4.0-aarch64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-unknown-linux-musl) | 3.8 MiB | `native/linux/arm64/musl` |
+| [comrak-1.4.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-pc-windows-msvc.exe) | 3.4 MiB | `native/win/x64` |
+| [comrak-1.4.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-unknown-linux-musl) | 4.2 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ comrak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:17:03Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:09:19Z._
