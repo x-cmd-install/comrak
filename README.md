@@ -14,11 +14,11 @@ x install comrak
 
 ## Code insight
 
-Total: **75,572** lines of code across **159** files in the top 5 languages.
+Total: **75,689** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 73,795 | 658 | 5,622 | 146 |
+| Rust | 73,912 | 658 | 5,627 | 146 |
 | OCaml | 665 | 0 | 42 | 1 |
 | Css | 318 | 0 | 80 | 2 |
 | Nix | 291 | 2 | 31 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,762 · **Forks**: 209 · **Open issues**: 287 · **Contributors**: 96
+- **Stars**: 1,763 · **Forks**: 209 · **Open issues**: 287 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 600 · **Open PRs**: 1 · **Closed issues**: 273 · **Open issues**: 14 · **Commits**: 2985
+- **Releases**: 104 · **Merged PRs**: 601 · **Open PRs**: 2 · **Closed issues**: 276 · **Open issues**: 11 · **Commits**: 2990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 7 | 61 | 0 | 4 | 5 | 460 |
-| last60d | 2026-10-12 | 10 | 93 | 0 | 14 | 7 | 598 |
-| 90d | 2026-09-12 | 11 | 128 | 0 | 14 | 7 | 652 |
-| last180d | 2026-06-14 | 14 | 149 | 0 | 17 | 7 | 723 |
-| 360d | 2025-12-16 | 17 | 214 | 1 | 28 | 10 | 854 |
-| last720d | 2024-12-21 | 37 | 346 | 1 | 77 | 12 | 1628 |
+| 30d | 2026-11-12 | 7 | 58 | 1 | 6 | 2 | 464 |
+| last60d | 2026-10-13 | 10 | 92 | 1 | 16 | 4 | 602 |
+| 90d | 2026-09-13 | 11 | 129 | 1 | 17 | 4 | 656 |
+| last180d | 2026-06-15 | 14 | 150 | 1 | 20 | 4 | 727 |
+| 360d | 2025-12-17 | 17 | 215 | 2 | 31 | 7 | 858 |
+| last720d | 2024-12-22 | 37 | 347 | 2 | 80 | 9 | 1633 |
 
 ## Release assets
 
@@ -75,6 +75,23 @@ Lowest-scoring checks:
 | [comrak-1.4.0-x86_64-pc-windows-msvc.exe](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-pc-windows-msvc.exe) | 3.4 MiB | `native/win/x64` |
 | [comrak-1.4.0-x86_64-unknown-linux-musl](https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-unknown-linux-musl) | 4.2 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **52** distros on [repology.org](https://repology.org/project/comrak). **5** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.54.0` | ⚠️ outdated |
+| Debian 14 | `0.54.0` | ⚠️ outdated |
+| Debian 13 | `0.29.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.41.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.20.0` | ⚠️ outdated |
+| Arch | `1.4.0` | ✅ latest |
+| Homebrew | `1.4.0` | ✅ latest |
+| Nix unstable | `1.3.0` | ⚠️ outdated |
+| Void | `0.51.0` | ⚠️ outdated |
+| Alpine edge | `1.2.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `comrak` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +101,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:09:30Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:54:23Z._
