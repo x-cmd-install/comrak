@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3409296,
       "digest": "sha256:211ec0fe31a5c4491724f980ee9f2ecc3ba80fd4c06b98da6ac82191161c8be8",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-09T05:01:45Z",
       "updated_at": "2026-12-09T05:01:49Z",
       "browser_download_url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-apple-darwin"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4019384,
       "digest": "sha256:b94537c56aa6173743f435ed96f27fd169084f10a16d0dda1b61b4eb72912470",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-09T05:01:34Z",
       "updated_at": "2026-12-09T05:01:45Z",
       "browser_download_url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-aarch64-unknown-linux-musl"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3615744,
       "digest": "sha256:caa0be6da5ed1da8f51577f27602f4b879c2555498554421ab414d7e9453a2c3",
-      "download_count": 33,
+      "download_count": 57,
       "created_at": "2026-12-09T05:04:26Z",
       "updated_at": "2026-12-09T05:04:32Z",
       "browser_download_url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-pc-windows-msvc.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4356272,
       "digest": "sha256:8f2ea782c1036dd8b336cb7298a1fc9bd998286540752ac210b1e727dce97478",
-      "download_count": 34,
+      "download_count": 39,
       "created_at": "2026-12-09T05:01:49Z",
       "updated_at": "2026-12-09T05:01:52Z",
       "browser_download_url": "https://github.com/kivikakk/comrak/releases/download/v1.4.0/comrak-1.4.0-x86_64-unknown-linux-musl"
