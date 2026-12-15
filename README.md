@@ -14,11 +14,11 @@ x install comrak
 
 ## Code insight
 
-Total: **75,727** lines of code across **159** files in the top 5 languages.
+Total: **76,177** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 73,950 | 658 | 5,629 | 146 |
+| Rust | 74,400 | 658 | 5,667 | 146 |
 | OCaml | 665 | 0 | 42 | 1 |
 | Css | 318 | 0 | 80 | 2 |
 | Nix | 291 | 2 | 31 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-09)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,762 · **Forks**: 208 · **Open issues**: 287 · **Contributors**: 96
+- **Stars**: 1,762 · **Forks**: 208 · **Open issues**: 289 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 605 · **Open PRs**: 4 · **Closed issues**: 276 · **Open issues**: 11 · **Commits**: 3000
+- **Releases**: 104 · **Merged PRs**: 608 · **Open PRs**: 3 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 6 | 59 | 3 | 6 | 1 | 400 |
-| last60d | 2026-10-15 | 10 | 95 | 3 | 16 | 4 | 605 |
-| 90d | 2026-09-15 | 11 | 131 | 3 | 17 | 4 | 651 |
-| last180d | 2026-06-17 | 14 | 154 | 3 | 20 | 4 | 729 |
-| 360d | 2025-12-19 | 17 | 219 | 4 | 31 | 7 | 854 |
-| last720d | 2024-12-24 | 37 | 351 | 4 | 80 | 9 | 1643 |
+| 30d | 2026-11-15 | 6 | 61 | 2 | 8 | 1 | 409 |
+| last60d | 2026-10-16 | 10 | 97 | 2 | 17 | 4 | 614 |
+| 90d | 2026-09-16 | 11 | 134 | 2 | 19 | 4 | 660 |
+| last180d | 2026-06-18 | 14 | 156 | 2 | 22 | 4 | 738 |
+| 360d | 2025-12-20 | 17 | 222 | 3 | 33 | 7 | 863 |
+| last720d | 2024-12-25 | 37 | 354 | 3 | 82 | 9 | 1655 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:56:21Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:28:30Z._
