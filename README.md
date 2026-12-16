@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-09)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 5
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 608 · **Open PRs**: 3 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3012
+- **Releases**: 104 · **Merged PRs**: 610 · **Open PRs**: 1 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3016
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 6 | 61 | 2 | 8 | 1 | 409 |
-| last60d | 2026-10-16 | 10 | 97 | 2 | 17 | 4 | 614 |
-| 90d | 2026-09-16 | 11 | 134 | 2 | 19 | 4 | 660 |
-| last180d | 2026-06-18 | 14 | 156 | 2 | 22 | 4 | 738 |
-| 360d | 2025-12-20 | 17 | 222 | 3 | 33 | 7 | 863 |
-| last720d | 2024-12-25 | 37 | 354 | 3 | 82 | 9 | 1655 |
+| 30d | 2026-11-16 | 6 | 58 | 0 | 8 | 1 | 411 |
+| last60d | 2026-10-17 | 10 | 99 | 0 | 17 | 4 | 616 |
+| 90d | 2026-09-17 | 11 | 134 | 0 | 19 | 4 | 662 |
+| last180d | 2026-06-19 | 14 | 158 | 0 | 22 | 4 | 740 |
+| 360d | 2025-12-21 | 17 | 224 | 1 | 33 | 7 | 865 |
+| last720d | 2024-12-26 | 37 | 356 | 1 | 82 | 9 | 1659 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:28:30Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:16:35Z._
