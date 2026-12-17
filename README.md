@@ -14,7 +14,7 @@ x install comrak
 
 ## Code insight
 
-Total: **76,177** lines of code across **159** files in the top 5 languages.
+Total: **76,173** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 610 · **Open PRs**: 1 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3016
+- **Releases**: 104 · **Merged PRs**: 610 · **Open PRs**: 1 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 6 | 58 | 0 | 8 | 1 | 411 |
-| last60d | 2026-10-17 | 10 | 99 | 0 | 17 | 4 | 616 |
-| 90d | 2026-09-17 | 11 | 134 | 0 | 19 | 4 | 662 |
-| last180d | 2026-06-19 | 14 | 158 | 0 | 22 | 4 | 740 |
-| 360d | 2025-12-21 | 17 | 224 | 1 | 33 | 7 | 865 |
-| last720d | 2024-12-26 | 37 | 356 | 1 | 82 | 9 | 1659 |
+| 30d | 2026-11-17 | 5 | 55 | 0 | 8 | 1 | 412 |
+| last60d | 2026-10-18 | 10 | 99 | 0 | 17 | 4 | 617 |
+| 90d | 2026-09-18 | 11 | 134 | 0 | 19 | 4 | 663 |
+| last180d | 2026-06-20 | 14 | 157 | 0 | 22 | 4 | 741 |
+| 360d | 2025-12-22 | 17 | 223 | 1 | 33 | 7 | 866 |
+| last720d | 2024-12-27 | 37 | 356 | 1 | 82 | 9 | 1660 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:16:35Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:02:57Z._
