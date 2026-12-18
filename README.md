@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 5 | 55 | 0 | 8 | 1 | 412 |
-| last60d | 2026-10-18 | 10 | 99 | 0 | 17 | 4 | 617 |
-| 90d | 2026-09-18 | 11 | 134 | 0 | 19 | 4 | 663 |
-| last180d | 2026-06-20 | 14 | 157 | 0 | 22 | 4 | 741 |
-| 360d | 2025-12-22 | 17 | 223 | 1 | 33 | 7 | 866 |
-| last720d | 2024-12-27 | 37 | 356 | 1 | 82 | 9 | 1660 |
+| 30d | 2026-11-18 | 4 | 53 | 0 | 7 | 1 | 412 |
+| last60d | 2026-10-19 | 10 | 98 | 0 | 17 | 4 | 617 |
+| 90d | 2026-09-19 | 11 | 133 | 0 | 19 | 4 | 663 |
+| last180d | 2026-06-21 | 14 | 157 | 0 | 22 | 4 | 741 |
+| 360d | 2025-12-23 | 17 | 222 | 1 | 33 | 7 | 866 |
+| last720d | 2024-12-28 | 37 | 356 | 1 | 82 | 9 | 1660 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:02:57Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:04:42Z._
