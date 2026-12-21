@@ -14,11 +14,11 @@ x install comrak
 
 ## Code insight
 
-Total: **76,173** lines of code across **159** files in the top 5 languages.
+Total: **76,256** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 74,400 | 658 | 5,667 | 146 |
+| Rust | 74,483 | 654 | 5,681 | 146 |
 | OCaml | 665 | 0 | 42 | 1 |
 | Css | 318 | 0 | 80 | 2 |
 | Nix | 291 | 2 | 31 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-21
 - **Assets in release**: 5
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 610 · **Open PRs**: 1 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3017
+- **Releases**: 104 · **Merged PRs**: 614 · **Open PRs**: 2 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 46 | 0 | 7 | 1 | 412 |
-| last60d | 2026-10-21 | 10 | 96 | 0 | 17 | 4 | 617 |
-| 90d | 2026-09-21 | 11 | 132 | 0 | 19 | 4 | 663 |
-| last180d | 2026-06-23 | 14 | 156 | 0 | 22 | 4 | 741 |
-| 360d | 2025-12-25 | 17 | 221 | 1 | 33 | 7 | 866 |
-| last720d | 2024-12-30 | 37 | 356 | 1 | 82 | 9 | 1660 |
+| 30d | 2026-11-21 | 3 | 49 | 1 | 7 | 1 | 324 |
+| last60d | 2026-10-22 | 9 | 100 | 1 | 16 | 4 | 610 |
+| 90d | 2026-09-22 | 11 | 135 | 1 | 19 | 4 | 666 |
+| last180d | 2026-06-24 | 14 | 160 | 1 | 22 | 4 | 752 |
+| 360d | 2025-12-26 | 17 | 225 | 2 | 33 | 7 | 874 |
+| last720d | 2024-12-31 | 37 | 360 | 2 | 82 | 9 | 1678 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:42Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:35Z._
