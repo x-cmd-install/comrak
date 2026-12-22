@@ -14,14 +14,14 @@ x install comrak
 
 ## Code insight
 
-Total: **76,256** lines of code across **159** files in the top 5 languages.
+Total: **77,707** lines of code across **159** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 74,483 | 654 | 5,681 | 146 |
-| OCaml | 665 | 0 | 42 | 1 |
+| Rust | 75,982 | 640 | 5,608 | 146 |
+| OCaml | 600 | 0 | 35 | 1 |
 | Css | 318 | 0 | 80 | 2 |
-| Nix | 291 | 2 | 31 | 5 |
+| Nix | 306 | 4 | 33 | 5 |
 | Toml | 215 | 6 | 37 | 5 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-09)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,763 · **Forks**: 208 · **Open issues**: 289 · **Contributors**: 96
+- **Stars**: 1,763 · **Forks**: 208 · **Open issues**: 290 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 104 · **Merged PRs**: 614 · **Open PRs**: 2 · **Closed issues**: 278 · **Open issues**: 11 · **Commits**: 3035
+- **Releases**: 104 · **Merged PRs**: 622 · **Open PRs**: 1 · **Closed issues**: 280 · **Open issues**: 10 · **Commits**: 3072
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 49 | 1 | 7 | 1 | 324 |
-| last60d | 2026-10-22 | 9 | 100 | 1 | 16 | 4 | 610 |
-| 90d | 2026-09-22 | 11 | 135 | 1 | 19 | 4 | 666 |
-| last180d | 2026-06-24 | 14 | 160 | 1 | 22 | 4 | 752 |
-| 360d | 2025-12-26 | 17 | 225 | 2 | 33 | 7 | 874 |
-| last720d | 2024-12-31 | 37 | 360 | 2 | 82 | 9 | 1678 |
+| 30d | 2026-11-22 | 3 | 56 | 0 | 8 | 1 | 353 |
+| last60d | 2026-10-23 | 9 | 108 | 0 | 17 | 3 | 639 |
+| 90d | 2026-09-23 | 11 | 139 | 0 | 21 | 3 | 695 |
+| last180d | 2026-06-25 | 14 | 168 | 0 | 24 | 3 | 781 |
+| 360d | 2025-12-27 | 17 | 233 | 1 | 35 | 6 | 903 |
+| last720d | 2025-01-01 | 37 | 368 | 1 | 84 | 8 | 1715 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for comrak lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:35Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:34:35Z._
