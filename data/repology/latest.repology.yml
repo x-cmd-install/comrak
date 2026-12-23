@@ -1,38 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: comrak
-  visiblename: comrak
-  version: 0.39.0
-  origversion: null
-  status: outdated
-  summary: CommonMark-compatible GitHub Flavored Markdown parser and formatter
-  maintainers:
-    - figsoda@pm.me
-    - ashe@kivikakk.ee
-  licenses:
-    - BSD-2-Clause
-- repo: freebsd
-  srcname: textproc/comrak
-  binname: comrak
-  visiblename: textproc/comrak
-  version: 0.59.0
-  origversion: null
-  status: outdated
-  summary: CommonMark + GFM compatible Markdown parser and renderer
-  maintainers:
-    - yuri@freebsd.org
-  categories:
-    - textproc
-- repo: nix_stable_25_11
-  srcname: comrak
-  visiblename: comrak
-  version: 0.48.0
-  origversion: null
-  status: outdated
-  summary: CommonMark-compatible GitHub Flavored Markdown parser and formatter
-  maintainers:
-    - ashe@kivikakk.ee
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_24
   subrepo: community
   srcname: comrak
@@ -85,13 +50,6 @@
     - qaq@qaq.land
   licenses:
     - BSD-2-Clause
-- repo: homebrew
-  srcname: comrak
-  visiblename: comrak
-  version: 1.4.0
-  origversion: null
-  status: newest
-  summary: CommonMark + GFM compatible Markdown parser and renderer
 - repo: alpine_edge
   subrepo: community
   srcname: comrak
@@ -255,20 +213,18 @@
     - tsimonq2@debian.org
   categories:
     - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: rust-comrak
-  binnames:
-    - librust-comrak-dev
-  visiblename: rust-comrak
-  version: 0.29.0
-  origversion: 0.29.0-2
+- repo: nix_stable_25_05
+  srcname: comrak
+  visiblename: comrak
+  version: 0.39.0
+  origversion: null
   status: outdated
+  summary: CommonMark-compatible GitHub Flavored Markdown parser and formatter
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - arnaud.ferraris@gmail.com
-  categories:
-    - universe/misc
+    - figsoda@pm.me
+    - ashe@kivikakk.ee
+  licenses:
+    - BSD-2-Clause
 - repo: fedora_40
   subrepo: release
   srcname: rust-comrak
@@ -361,6 +317,32 @@
     - BSD-2-Clause
   categories:
     - Unspecified
+- repo: freebsd
+  srcname: textproc/comrak
+  binname: comrak
+  visiblename: textproc/comrak
+  version: 0.59.0
+  origversion: 0.59.0_1
+  status: outdated
+  summary: CommonMark + GFM compatible Markdown parser and renderer
+  maintainers:
+    - yuri@freebsd.org
+  categories:
+    - textproc
+- repo: homebrew
+  srcname: comrak
+  visiblename: comrak
+  version: 1.4.0
+  origversion: null
+  status: newest
+  summary: CommonMark + GFM compatible Markdown parser and renderer
+- repo: homebrew
+  srcname: comrak
+  visiblename: comrak
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CommonMark + GFM compatible Markdown parser and renderer
 - repo: kali_rolling
   subrepo: main
   srcname: rust-comrak
@@ -381,9 +363,9 @@
   srcname: comrak
   binname: comrak
   visiblename: comrak
-  version: 0.59.0
-  origversion: 0.59.0-2
-  status: outdated
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
   summary: CommonMark + GFM compatible Markdown parser and renderer
   licenses:
     - BSD-2-Clause
@@ -392,9 +374,9 @@
   srcname: comrak
   binname: comrak
   visiblename: comrak
-  version: 1.3.0
-  origversion: 1.3.0-1
-  status: outdated
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
   summary: CommonMark + GFM compatible Markdown parser and renderer
   licenses:
     - BSD-2-Clause
@@ -429,6 +411,17 @@
   summary: CommonMark-compatible GitHub Flavored Markdown parser and formatter
   maintainers:
     - figsoda@pm.me
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_25_11
+  srcname: comrak
+  visiblename: comrak
+  version: 0.48.0
+  origversion: null
+  status: outdated
+  summary: CommonMark-compatible GitHub Flavored Markdown parser and formatter
+  maintainers:
+    - ashe@kivikakk.ee
   licenses:
     - BSD-2-Clause
 - repo: nix_stable_26_05
@@ -558,6 +551,20 @@
     - arnaud.ferraris@gmail.com
   categories:
     - universe/misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: rust-comrak
+  binnames:
+    - librust-comrak-dev
+  visiblename: rust-comrak
+  version: 0.29.0
+  origversion: 0.29.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - arnaud.ferraris@gmail.com
+  categories:
+    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: rust-comrak
@@ -607,21 +614,6 @@
     - librust-comrak-dev
   visiblename: rust-comrak
   version: 0.54.0
-  origversion: 0.54.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - arnaud.ferraris@gmail.com
-    - tsimonq2@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: rust-comrak
-  binnames:
-    - librust-comrak-dev
-  visiblename: rust-comrak
-  version: 0.54.0
   origversion: 0.54.0-3
   status: outdated
   maintainers:
@@ -643,13 +635,6 @@
     - cinerea0@protonmail.com
   licenses:
     - BSD-2-Clause
-- repo: homebrew
-  srcname: comrak
-  visiblename: comrak
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CommonMark + GFM compatible Markdown parser and renderer
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: rust-comrak
